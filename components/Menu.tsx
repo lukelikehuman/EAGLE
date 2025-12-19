@@ -1,29 +1,26 @@
 
 import React from 'react';
-import { Flame, Leaf, Wind } from 'lucide-react';
+import { Flame, Utensils, Coffee } from 'lucide-react';
 
 const Menu: React.FC = () => {
   const items = [
     {
       icon: <Flame className="w-6 h-6" />,
-      title: "柴燒獵人餐盤",
-      height: "1,200m",
-      desc: "選用在地野放山豬，搭配相思木慢火煙燻，佐以高山原味時蔬與香草根莖。",
-      price: "NT$ 880"
+      title: "山脈盛宴套餐 (Boutique Camp Dinner)",
+      desc: "包含低溫熟成主廚肉類主食、高冷地產時蔬、特製山系湯品與暖心炊飯。",
+      note: "適合 4 人以上團體預約"
     },
     {
-      icon: <Leaf className="w-6 h-6" />,
-      title: "森林松針炊飯",
-      height: "2,500m",
-      desc: "以古法柴火慢炊，帶有淡淡松木香氣，配上多種野菇與現磨山葵根，是能量與平衡的體現。",
-      price: "NT$ 620"
+      icon: <Utensils className="w-6 h-6" />,
+      title: "日出行動餐盒 (Summit Breakfast)",
+      desc: "輕巧高能量設計。包含手作飯糰、自製煙燻肉片與溫熱堅果飲，伴您迎接登頂曙光。",
+      note: "為體能補給而生"
     },
     {
-      icon: <Wind className="w-6 h-6" />,
-      title: "雲霧鮮魚湯",
-      height: "3,000m",
-      desc: "清澈甘甜的山泉水基底，搭配高冷淡水魚鮮與自製發酵酸白菜，為攀登後的靈魂暖心。",
-      price: "NT$ 550"
+      icon: <Coffee className="w-6 h-6" />,
+      title: "林道午茶午茶 (Forest Tea Break)",
+      desc: "現磨高山精品咖啡或手採茶，搭配主廚特製能量點心，在休息時刻找回平靜。",
+      note: "登山行程中繼點推薦"
     }
   ];
 
@@ -32,34 +29,28 @@ const Menu: React.FC = () => {
       <div className="container mx-auto px-6">
         <div className="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
           <div>
-            <h2 className="font-serif text-4xl md:text-6xl mb-4 text-white">山系旬味</h2>
-            <p className="text-hiking-sand uppercase tracking-widest text-sm">Seasonal Mountain Menu</p>
+            <h2 className="font-serif text-4xl md:text-6xl mb-4 text-white">野營食藝範例</h2>
+            <p className="text-hiking-sand uppercase tracking-widest text-sm">Signature Camping Catering</p>
           </div>
           <div className="max-w-md text-right">
             <p className="text-hiking-cream/60">
-              每一道菜色皆對應不同的山區高度，依照食材在該氣候下的生命力進行編排。
+              我們的外燴服務不侷限於菜單，更可根據您的紮營點與氣候動態客製化。
             </p>
           </div>
         </div>
 
         <div className="grid md:grid-cols-3 gap-8">
           {items.map((item, index) => (
-            <div key={index} className="group relative bg-white/5 p-8 rounded-sm border border-white/10 hover:bg-white/10 transition-all duration-500 hover:-translate-y-2">
-              <div className="flex justify-between items-start mb-12">
-                <div className="p-3 bg-hiking-green rounded-full text-white">
-                  {item.icon}
-                </div>
-                <span className="font-serif text-hiking-sand text-xl">{item.height}</span>
+            <div key={index} className="group relative bg-white/5 p-8 rounded-sm border border-white/10 hover:bg-white/10 transition-all duration-500">
+              <div className="p-3 bg-hiking-green w-fit rounded-full text-white mb-8">
+                {item.icon}
               </div>
               <h3 className="text-2xl font-serif mb-4 text-white">{item.title}</h3>
               <p className="text-hiking-cream/50 leading-relaxed mb-8">
                 {item.desc}
               </p>
-              <div className="flex justify-between items-center border-t border-white/10 pt-6">
-                <span className="font-bold text-xl">{item.price}</span>
-                <button className="text-hiking-sand hover:text-white transition-colors flex items-center gap-2 text-sm uppercase tracking-widest">
-                  詳情 / 預約
-                </button>
+              <div className="border-t border-white/10 pt-6">
+                <span className="text-hiking-sand text-sm italic">{item.note}</span>
               </div>
             </div>
           ))}

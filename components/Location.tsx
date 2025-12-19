@@ -9,7 +9,7 @@ const Location: React.FC = () => {
         <div className="flex flex-col md:flex-row bg-hiking-dark rounded-2xl overflow-hidden shadow-2xl">
           <div className="w-full md:w-1/2 h-[400px] grayscale contrast-125 opacity-80">
             <iframe 
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.0763261765!2d120.2935182!3d22.6587518!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346e0542873c3ce7%3A0x29416a065931597c!2z5Y-N5L2c55So5Yqb6KiT57e056m66Zq0!5e0!3m2!1szh-TW!2stw!4v1711234567890!5m2!1szh-TW!2stw" 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3682.805540307077!2d120.28318087595204!3d22.661058229764516!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x346e05973787729f%3A0x6b87617b07572793!2zODA06auY6ZuE5biC6byT5bGx5Y2A6ZuE5bOw6LevMjHoZnI!5e0!3m2!1szh-TW!2stw!4v1711234567890!5m2!1szh-TW!2stw" 
               width="100%" 
               height="100%" 
               style={{ border: 0 }} 
@@ -24,10 +24,10 @@ const Location: React.FC = () => {
             <div className="space-y-4 text-hiking-cream/70 mb-10">
               <div className="flex gap-4">
                 <MapPin className="w-5 h-5 flex-shrink-0 text-hiking-sand" />
-                <p>804 高雄市鼓山區美術東五路 61 號 2 樓</p>
+                <p>804 高雄市鼓山區雄峰路 21 號</p>
               </div>
               <p className="pl-9 leading-relaxed">
-                鄰近柴山龍泉寺登山口，是您下山後的最佳能量休憩站。
+                座落於柴山腳下，緊鄰步道入口。無論是登山前的期待，或是登頂後的慶祝，這裡都是您最溫暖的能量站。
               </p>
             </div>
             <div className="p-6 bg-white/5 border border-white/10 rounded-lg">

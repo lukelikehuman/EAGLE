@@ -2,6 +2,7 @@
 import React from 'react';
 import Hero from './components/Hero';
 import Story from './components/Story';
+import Services from './components/Services';
 import Menu from './components/Menu';
 import Gallery from './components/Gallery';
 import Location from './components/Location';
@@ -13,6 +14,7 @@ const App: React.FC = () => {
     <div className="relative w-full overflow-hidden bg-hiking-cream">
       <Hero />
       <Story />
+      <Services />
       <Menu />
       <Gallery />
       <Location />
